@@ -2,27 +2,39 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
+        <link rel="stylesheet" href="styles.css">
         <title>Home Page</title>
         <link rel="icon" type="image/png" href="images/favicon.png">
     </head>
     <body>
     <!-- heading code -->
-        <h1>Dead Cells Game Review <img src="images/gamelogo.jpg" alt ="Dead Cells Logo" width="40" height="40"></h1> 
+        <h1>Dead Cells Game Review <img src="images/gamelogo.png" alt ="Dead Cells Logo" width="40" height="40"></h1> 
         <h2><em>Beheaded</em></h2>
         <!-- heading -->
         <!-- image code -->
-        <img src="images/gamecoverart.jpg" alt ="Game cover art" width="400" height="auto">
+        <div class="image">
+        <img src ="images/gamecoverart.jpg" alt ="Game cover art" width="400" height="auto" id="GameImage">
         <p>Dead Cells is a 2018 roguelike-Metroidvania game developed by Motion Twin. The player takes the role of an amorphous creature called the Prisoner. As the Prisoner, the player must fight their way out of a diseased island in order to slay the island's King. The player gains weapons, treasure and other tools through exploration of the procedurally generated levels.</p>
-       
-        <p>My game review will cover the gameplay in Dead Cells, Items/weapons found in the game, design of the levels and the final review.</p>
+        </div>
+    <p id="content">My game review will cover the gameplay in Dead Cells, Items/weapons found in the game, design of the levels and the final review.</p>
+    <div class="navbar">
+    <footer style="gap: 0px; grid-template-columns: repeat(1, minmax(0, 1fr)); grid-template-rows: repeat(1, minmax(0, 1fr));">
     <table>
     <tr>
     <th><a href="gameplay.html">Gameplay Page</a></th>
+        </tr>
+    <tr>
     <th><a href="items.html">Items Page</a></th>
+        </tr>
+    <tr>
     <th><a href="levels.html">Levels Page</a></th>
+        </tr>
+    <tr>
     <th><a href="review.html">Review Page</a></th>
     </tr>    
     </table>
+        </footer>
+    </div>
     </body>
 </html>
 
