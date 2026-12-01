@@ -18,11 +18,10 @@ h2 {
 }
 
 .container2 {
-
     margin-left: 250px;
-    margin-right: 350px;
+    margin-right: 250px;
     padding: 10px;
-    padding-top: 250px
+    padding-top: 250px;
 }
 
 p {
@@ -67,8 +66,9 @@ a {
 .image {
     padding-bottom: 200px;
     padding-top: 50px;
+    margin-left: 100px
 }
 
 .title {
-    display: grid
+    display: grid;
 }
