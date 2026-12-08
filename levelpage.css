@@ -7,6 +7,10 @@ body {
     background-color: black;
 }
 
+.title {
+    display: grid;
+}
+
 h1 {
     color: white;
     text-align: center;
@@ -24,6 +28,7 @@ h2 {
     border: 4px solid black;
     padding: 10px;
     font-size: large;
+    margin-top: 100px;
 }
 
 #GameImage {
@@ -44,7 +49,7 @@ footer {
 .navbar {
     align-content: center;
     text-align: center;
-    margin-top: 650px;
+    margin-top: 691px;
 }
 
 a {
@@ -52,8 +57,13 @@ a {
     margin-right: 150px;
     padding: 20px;
     background-color: black;
+    color: white;
 }
 
 .image {
     display: flex;
+}
+
+a:link {
+    text-decoration: none;
 }
