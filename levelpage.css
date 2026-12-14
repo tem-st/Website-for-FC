@@ -28,6 +28,15 @@ h2 {
     padding-right: 360px;
 }
 
+.container3 {
+    
+}
+
+.container4 {
+    
+}
+
+
 p {
     background-color: cadetblue;
     border: 4px solid black;
@@ -38,6 +47,18 @@ p {
 }
 
 #GameImage {
+    display: inline-block;
+    margin: 10px;
+    border: 4px solid black;
+}
+
+#Morass {
+    display: inline-block;
+    margin: 10px;
+    border: 4px solid black;
+}
+
+#Dracula {
     display: inline-block;
     margin: 10px;
     border: 4px solid black;
@@ -67,7 +88,6 @@ a {
 }
 
 .image {
-    display: flex;
     padding-left: 100px;
     padding-top: 50px;
     position: absolute;
