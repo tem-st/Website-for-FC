@@ -18,23 +18,31 @@ h2 {
 }
 
 .container2 {
-    margin-left: 938px;
+    margin-left: 150px;
     padding: 10px;
-    padding-top: 250px;
+    padding-top: 50px;
     padding-right: 360px;
+    display: inline-flex;
 }
 
 p {
     background-color: cadetblue;
     border: 4px solid black;
     padding: 15px;
-    padding-bottom: 100px;
     font-size: large;
 }
 
 .container3 {
-    display: flex;
-    padding-left: 110px;
+    margin-left: 110px;
+    margin-bottom: 100px;
+    padding: 20px;
+    border: solid;
+    display: inline-flex;
+    background-color: cadetblue;
+}
+
+.container4 {
+    display: inline-flex;
 }
 
 span {
@@ -43,13 +51,14 @@ span {
 }
 
 footer {
-    font-size: x-large;
+    font-size: large;
 }
 
 .navbar {
     align-content: center;
     text-align: center;
-    margin-top: 325px;
+    padding-bottom: 30px;
+    
 }
 
 a {
@@ -61,10 +70,9 @@ a {
 }
 
 .image {
-    display: flex;
+    display: table-caption;
     padding-left: 100px;
-    padding-top: 50px;
-    position: fixed;
+    padding-top: 56px;
 }
 
 #GameImage {

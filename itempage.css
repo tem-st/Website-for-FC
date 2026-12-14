@@ -30,12 +30,19 @@ h2 {
     padding: 10px;
     margin-top: 100px;
     font-size: large;
+    position: relative;
 }
 
 .container3 {
     display: flex;
     justify-content: center;
     margin-top: 50px;
+}
+
+tr {
+    text-align: center;
+    align-content: center;
+    position: relative;
 }
 
 table {
@@ -58,13 +65,13 @@ span {
 }
 
 footer {
-    font-size: x-large;
+    font-size: large;
 }
 
 .navbar {
     align-content: center;
     text-align: center;
-    margin-top: 580px;
+    margin-top: 49px;
 }
 
 a {

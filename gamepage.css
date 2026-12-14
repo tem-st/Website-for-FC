@@ -21,7 +21,8 @@ h2 {
     margin-left: 250px;
     margin-right: 350px;
     padding: 10px;
-    padding-top: 250px;
+    padding-top: 50px;
+    position: relative;
 }
 
 p {
@@ -53,7 +54,8 @@ footer {
 .navbar {
     align-content: center;
     text-align: center;
-    margin-top: 0px;
+    position: relative;
+    margin-left: 38px;
 }
 
 a {
@@ -65,8 +67,7 @@ a {
 }
 
 .image {
-    padding-bottom: 200px;
-    padding-top: 50px;
+    padding-top: 23px;
 }
 
 #GameImage {
