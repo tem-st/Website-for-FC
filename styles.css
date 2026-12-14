@@ -44,13 +44,13 @@ span {
 }
 
 footer {
-    font-size: x-large;
+    font-size: large;
 }
 
 .navbar {
     align-content: center;
     text-align: center;
-    margin-top: 507px;
+    margin-top: 60px;
 }
 
 a {
@@ -65,7 +65,7 @@ a {
     display: flex;
     padding-left: 100px;
     padding-top: 50px;
-    position: fixed;
+    position: absolute;
 }
 
 .title {

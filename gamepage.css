@@ -47,13 +47,13 @@ span {
 }
 
 footer {
-    font-size: x-large;
+    font-size: large;
 }
 
 .navbar {
     align-content: center;
     text-align: center;
-    margin-top: 120px;
+    margin-top: 0px;
 }
 
 a {
