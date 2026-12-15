@@ -32,6 +32,19 @@ h2 {
     position: relative;
 }
 
+p {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 767px) {
+    .container2 {
+        margin-left: 0;
+        padding: 10px;
+    }
+}
+
 .container3 {
     display: flex;
     justify-content: center;
@@ -72,11 +85,24 @@ footer {
 }
 
 a {
-    margin-left: 150px;
-    margin-right: 150px;
+    color: white;
+}
+
+.navbutton {
     padding: 20px;
     background-color: black;
-    color: white;
+    display: inline-block;
+}
+
+@media (max-width: 767px) {
+    .navbutton {
+        display: block;
+        width: 97%;
+    }
+}
+
+a:hover {
+    color: lightgrey;
 }
 
 a:link {

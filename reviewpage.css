@@ -25,11 +25,22 @@ h2 {
     display: inline-flex;
 }
 
+@media (max-width: 767px) {
+    .container2 {
+        margin-left: 0;
+        padding: 10px;
+    }
+}
+
 p {
     background-color: cadetblue;
     border: 4px solid black;
     padding: 15px;
     font-size: large;
+    
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
 }
 
 .container3 {
@@ -58,27 +69,59 @@ footer {
     align-content: center;
     text-align: center;
     padding-bottom: 30px;
-    margin-top: 340px;
+    margin-top: 408px;
 }
 
 a {
-    margin-left: 150px;
-    margin-right: 150px;
+    color: white;
+}
+
+.navbutton {
     padding: 20px;
     background-color: black;
-    color: white;
+    display: inline-block;
+}
+
+@media (max-width: 767px) {
+    .navbutton {
+        display: block;
+        width: 97%;
+    }
+}
+
+a:hover {
+    color: lightgrey;
 }
 
 .image {
     display: table-caption;
     padding-left: 100px;
-    padding-top: 56px;
+    padding-top: 50px;
+}
+
+@media (max-width: 767px) {
+    .container2 {
+        margin-left: 0;
+        padding: 10px;
+    }
 }
 
 #GameImage {
     display: inline-block;
     margin: 10px;
     border: 4px solid black;
+    
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+}
+
+@media (max-width: 767px) {
+    .image {
+        margin-left: 0;
+        padding: 10px;
+        position: relative;
+    }
 }
 
 .title {
