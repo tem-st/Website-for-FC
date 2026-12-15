@@ -24,7 +24,7 @@ p {
     padding-bottom: 100px;
     font-size: large;
     position: relative;
-    
+
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
@@ -37,7 +37,6 @@ p {
     padding-right: 360px;
 }
 
-
 @media (max-width: 767px) {
     .container2 {
         margin-left: 0;
@@ -49,7 +48,7 @@ p {
     display: inline-block;
     margin: 10px;
     border: 4px solid black;
-    
+
     max-width: 100%;
     height: auto;
     box-sizing: border-box;
@@ -84,6 +83,7 @@ a {
     .navbutton {
         display: block;
         width: 97%;
+        padding: 11px;
     }
 }
 
@@ -103,6 +103,10 @@ a:hover {
         margin-left: 0;
         padding: 10px;
         position: relative;
+    }
+
+    #GameImage {
+        margin: 0 auto;
     }
 }
 
